@@ -145,9 +145,8 @@ jobs:
             --volname "ServiceNow MCP Setup" \
             --window-size 600 400 \
             --icon-size 128 \
-            --icon "ServiceNow MCP Setup.app" 150 185 \
+            --icon "ServiceNow MCP Setup.app" 300 185 \
             --hide-extension "ServiceNow MCP Setup.app" \
-            --app-drop-link 450 185 \
             --no-internet-enable \
             "installer/build/mac/dist-arm64/${DMG_NAME}" \
             "installer/build/mac/dist-arm64/ServiceNow MCP Setup.app"
